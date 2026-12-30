@@ -1,27 +1,32 @@
 [
-  {
-    "dataset": "SNLI-TR",
-    "kind": "licence-unmapped",
-    "reason": "Reviewed 2026-11: catalog value is intentional"
-  },
-  {
-    "dataset": "Wikipedia (Turkish)",
-    "kind": "licence-unmapped",
-    "reason": "Reviewed 2026-11: catalog value is intentional"
-  },
-  {
-    "dataset": "OpenITI-MAKHZAN Ottoman Lines (HF OttomanNLP)",
-    "kind": "licence-unmapped",
-    "reason": "Reviewed 2026-11: catalog value is intentional"
-  },
-  {
-    "dataset": "Basis Global Emotions",
-    "kind": "licence-unmapped",
-    "reason": "Reviewed 2026-12: catalog value is intentional (Basis Data License 1.0; HF card uses license:other)"
-  },
-  {
-    "dataset": "FineWiki",
-    "kind": "licence-unmapped",
-    "reason": "Reviewed 2026-12: catalog value is intentional (CC BY-SA 4.0 / GFDL dual license)"
-  }
+ {
+  "dataset": "SNLI-TR",
+  "kind": "licence-unmapped",
+  "reason": "Reviewed 2026-11: catalog value is intentional"
+ },
+ {
+  "dataset": "Wikipedia (Turkish)",
+  "kind": "licence-unmapped",
+  "reason": "Reviewed 2026-11: catalog value is intentional"
+ },
+ {
+  "dataset": "OpenITI-MAKHZAN Ottoman Lines (HF OttomanNLP)",
+  "kind": "licence-unmapped",
+  "reason": "Reviewed 2026-11: catalog value is intentional"
+ },
+ {
+  "dataset": "Basis Global Emotions",
+  "kind": "licence-unmapped",
+  "reason": "Reviewed 2026-12: catalog value is intentional (Basis Data License 1.0; HF card uses license:other)"
+ },
+ {
+  "dataset": "FineWiki",
+  "kind": "licence-unmapped",
+  "reason": "Reviewed 2026-12: catalog value is intentional (CC BY-SA 4.0 / GFDL dual license)"
+ },
+ {
+  "dataset": "Basis Conversations 1500",
+  "kind": "licence-unmapped",
+  "reason": "Reviewed 2026-12: catalog value is intentional (Basis Data License 1.0; HF card uses license:other)"
+ }
 ]
