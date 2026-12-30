@@ -27,6 +27,7 @@ export const PERMISSIVE_LICENSES = new Set([
 
 export const SHAREALIKE_LICENSES = new Set([
   'CC BY-SA 4.0',
+  'CC BY-SA 4.0 / GFDL',
   'CC BY-SA 3.0',
   'CC BY-SA 3.0 / GFDL',
   'MPL-2.0',
