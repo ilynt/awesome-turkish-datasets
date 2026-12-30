@@ -1,15 +1,15 @@
 <!-- Generated from datasets.json by scripts/build.mjs. Do not edit by hand; run: node scripts/build.mjs -->
 # Catalog Analysis
 
-Deterministic profile of **452 verified datasets** in [`datasets.json`](../datasets.json) (SHA-256: `3e6678abf930`, machine-readable snapshot: [`summary.json`](summary.json)).
+Deterministic profile of **467 verified datasets** in [`datasets.json`](../datasets.json) (SHA-256: `5bf45818b53b`, machine-readable snapshot: [`summary.json`](summary.json)).
 
 ## Key Findings
 
-- **Open access vs. permissive licensing:** 389 of 452 entries (86.1%) are openly downloadable, but only **138 (30.5%)** carry an open permissive license (`CC0 1.0`, `CC BY`, `Apache-2.0`, `MIT`, `BSD-3-Clause`, `CDLA-Permissive-2.0`, `ODC Attribution`). Another **162 open entries (41.6% of open)** have their license intentionally left blank because the source does not specify a data license or upstream terms conflict.
+- **Open access vs. permissive licensing:** 404 of 467 entries (86.5%) are openly downloadable, but only **150 (32.1%)** carry an open permissive license (`CC0 1.0`, `CC BY`, `Apache-2.0`, `MIT`, `BSD-3-Clause`, `CDLA-Permissive-2.0`, `ODC Attribution`). Another **165 open entries (40.8% of open)** have their license intentionally left blank because the source does not specify a data license or upstream terms conflict.
 - **Task-level bottlenecks:** **1 of 35 primary tasks** currently have zero open-permissive datasets, and **4 tasks** have 3 or fewer entries in total.
-- **Recent release acceleration:** 265 of 452 entries (58.6%) were released in 2024–2026.
-- **Platform concentration:** Canonical sources hosted on Hugging Face rose from **12.4%** (2022 and earlier) to **89.1%** (2024–2026), while persistent DOI repositories (Zenodo / OSF) account for **17 entries (3.8%)** across the entire catalog.
-- **Origins, lineage, and papers:** **319 of 452 entries (70.6%)** have a verified creation origin (**129** Original, **81** Translated, **60** Derived, **34** Synthetic, **15** Template; **133** unstated or mixed). **72 entries** record direct in-catalog lineage (103 edges across 61 upstream parents; 50 root parents), and **158 entries (35%)** link to a distinct canonical paper.
+- **Recent release acceleration:** 280 of 467 entries (60%) were released in 2024–2026.
+- **Platform concentration:** Canonical sources hosted on Hugging Face rose from **12.4%** (2022 and earlier) to **89.6%** (2024–2026), while persistent DOI repositories (Zenodo / OSF) account for **17 entries (3.6%)** across the entire catalog.
+- **Origins, lineage, and papers:** **331 of 467 entries (70.9%)** have a verified creation origin (**129** Original, **84** Translated, **61** Derived, **40** Synthetic, **17** Template; **136** unstated or mixed). **73 entries** record direct in-catalog lineage (104 edges across 61 upstream parents; 50 root parents), and **158 entries (33.8%)** link to a distinct canonical paper.
 
 ## Catalog Growth
 
@@ -29,10 +29,10 @@ Deterministic profile of **452 verified datasets** in [`datasets.json`](../datas
 
 | Scope | Entries | Open · Permissive | Open · ShareAlike | Open · NC / Custom | Open · Unstated | Gated / Reg. | Paid |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| **All catalog** | 452 | 138 (30.5%) | 54 | 35 | 162 (35.8%) | 32 | 31 |
-| Text, NLP & LLM | 316 | 96 (30.4%) | 47 | 20 | 112 (35.4%) | 24 | 17 |
-| Speech & Audio | 64 | 18 (28.1%) | 5 | 4 | 20 (31.3%) | 5 | 12 |
-| Vision, OCR & Multimodal | 72 | 24 (33.3%) | 2 | 11 | 30 (41.7%) | 3 | 2 |
+| **All catalog** | 467 | 150 (32.1%) | 54 | 35 | 165 (35.3%) | 32 | 31 |
+| Text, NLP & LLM | 327 | 107 (32.7%) | 47 | 20 | 112 (34.3%) | 24 | 17 |
+| Speech & Audio | 65 | 18 (27.7%) | 5 | 4 | 21 (32.3%) | 5 | 12 |
+| Vision, OCR & Multimodal | 75 | 25 (33.3%) | 2 | 11 | 32 (42.7%) | 3 | 2 |
 
 ## Primary Tasks and License Gaps
 
@@ -58,10 +58,10 @@ Deterministic profile of **452 verified datasets** in [`datasets.json`](../datas
 
 | Era | Entries | Hugging Face | GitHub | ELRA / LDC | Zenodo / OSF (DOI) | Academic & Other |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **All catalog** | 452 | 281 (62.2%) | 58 (12.8%) | 29 | 17 (3.8%) | 67 |
+| **All catalog** | 467 | 296 (63.4%) | 58 (12.4%) | 29 | 17 (3.6%) | 67 |
 | 2022 and earlier | 137 | 17 (12.4%) | 45 (32.8%) | 18 | 6 (4.4%) | 51 |
 | 2023 | 40 | 28 (70%) | 4 (10%) | 7 | 0 (0%) | 1 |
-| 2024–2026 | 265 | 236 (89.1%) | 9 (3.4%) | 4 | 11 (4.2%) | 5 |
+| 2024–2026 | 280 | 251 (89.6%) | 9 (3.2%) | 4 | 11 (3.9%) | 5 |
 
 ## Dataset Origins and Lineage
 
@@ -73,17 +73,17 @@ Deterministic profile of **452 verified datasets** in [`datasets.json`](../datas
 
 | Scope | Entries | Original | Translated | Synthetic | Template | Derived | Unstated / Mixed |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| **All catalog** | 452 | 129 (28.5%) | 81 (17.9%) | 34 | 15 | 60 | 133 (29.4%) |
-| Text, NLP & LLM | 316 | 87 (27.5%) | 62 (19.6%) | 20 | 10 | 34 | 103 (32.6%) |
-| Speech & Audio | 64 | 18 (28.1%) | 2 (3.1%) | 13 | 0 | 20 | 11 (17.2%) |
-| Vision, OCR & Multimodal | 72 | 24 (33.3%) | 17 (23.6%) | 1 | 5 | 6 | 19 (26.4%) |
+| **All catalog** | 467 | 129 (27.6%) | 84 (18%) | 40 | 17 | 61 | 136 (29.1%) |
+| Text, NLP & LLM | 327 | 87 (26.6%) | 63 (19.3%) | 26 | 11 | 34 | 106 (32.4%) |
+| Speech & Audio | 65 | 18 (27.7%) | 2 (3.1%) | 13 | 0 | 21 | 11 (16.9%) |
+| Vision, OCR & Multimodal | 75 | 24 (32%) | 19 (25.3%) | 1 | 6 | 6 | 19 (25.3%) |
 | 2022 and earlier | 137 | 52 (38%) | 16 (11.7%) | 0 | 1 | 20 | 48 (35%) |
 | 2023 | 40 | 14 (35%) | 8 (20%) | 0 | 0 | 3 | 15 (37.5%) |
-| 2024–2026 | 265 | 56 (21.1%) | 57 (21.5%) | 34 | 14 | 37 | 67 (25.3%) |
+| 2024–2026 | 280 | 56 (20%) | 60 (21.4%) | 40 | 16 | 38 | 70 (25%) |
 
-### Most-Referenced Upstream Datasets (72 derived entries · 103 lineage edges)
+### Most-Referenced Upstream Datasets (73 derived entries · 104 lineage edges)
 
-72 catalog entries reference 61 listed upstream datasets (50 root parents; 15 multi-parent entries). External upstreams not listed in `datasets.json` remain documented in entry descriptions rather than `derivativeOf`.
+73 catalog entries reference 61 listed upstream datasets (50 root parents; 15 multi-parent entries). External upstreams not listed in `datasets.json` remain documented in entry descriptions rather than `derivativeOf`.
 
 | Upstream dataset | Direct derivatives |
 | :--- | ---: |
@@ -104,17 +104,17 @@ Note: `derivativeOf` and `paperUrl` are conditional provenance fields rather tha
 
 | Field | Populated | Coverage | Blank | Notes |
 | :--- | ---: | ---: | ---: | :--- |
-| `released` | 442 / 452 | 97.8% | 10 | Undated entries are excluded from time-series axes |
-| `description` | 452 / 452 | 100% | 0 | Verified from canonical source |
-| `size` | 402 / 452 | 88.9% | 50 | Blank when stored download size could not be measured from the source |
-| `scale` | 443 / 452 | 98% | 9 | Verified from canonical source |
-| `task` | 452 / 452 | 100% | 0 | Verified from canonical source |
-| `license` | 270 / 452 | 59.7% | 182 | Left blank when source does not state a data license or upstream terms conflict |
-| `downloadUrl` | 375 / 452 | 83% | 77 | Blank when files require manual request, registration, or purchase |
-| `origin` | 319 / 452 | 70.6% | 133 | Blank when the source does not document creation origin or mixes mechanisms |
-| `derivativeOf` | 72 / 452 | 15.9% | 380 | Conditional field (not missing metadata): populated only for direct derivatives of listed catalog entries |
-| `paperUrl` | 158 / 452 | 35% | 294 | Conditional field (not missing metadata): populated when a distinct canonical paper exists beyond `sourceUrl` |
-| `lastVerified` | 409 / 452 | 90.5% | 43 | UTC date of the most recent live source inspection; blank when the source could not be inspected directly |
+| `released` | 457 / 467 | 97.9% | 10 | Undated entries are excluded from time-series axes |
+| `description` | 467 / 467 | 100% | 0 | Verified from canonical source |
+| `size` | 417 / 467 | 89.3% | 50 | Blank when stored download size could not be measured from the source |
+| `scale` | 458 / 467 | 98.1% | 9 | Verified from canonical source |
+| `task` | 467 / 467 | 100% | 0 | Verified from canonical source |
+| `license` | 282 / 467 | 60.4% | 185 | Left blank when source does not state a data license or upstream terms conflict |
+| `downloadUrl` | 390 / 467 | 83.5% | 77 | Blank when files require manual request, registration, or purchase |
+| `origin` | 331 / 467 | 70.9% | 136 | Blank when the source does not document creation origin or mixes mechanisms |
+| `derivativeOf` | 73 / 467 | 15.6% | 394 | Conditional field (not missing metadata): populated only for direct derivatives of listed catalog entries |
+| `paperUrl` | 158 / 467 | 33.8% | 309 | Conditional field (not missing metadata): populated when a distinct canonical paper exists beyond `sourceUrl` |
+| `lastVerified` | 424 / 467 | 90.8% | 43 | UTC date of the most recent live source inspection; blank when the source could not be inspected directly |
 
 ## Methodology Notes
 

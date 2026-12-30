@@ -2,38 +2,38 @@
   "schemaVersion": 2,
   "source": {
     "file": "datasets.json",
-    "sha256": "3e6678abf930525c9d3a2cb7c14427faac005cab875ca6b50f5e149b59724565",
-    "entries": 452
+    "sha256": "5bf45818b53bf884ed238e378009bb92a734a36ac9719314eb493f7db4157061",
+    "entries": 467
   },
   "totals": {
-    "entries": 452,
-    "open": 389,
-    "openSharePct": 86.1,
-    "openPermissive": 138,
-    "openPermissiveSharePct": 30.5,
-    "openUnstated": 162,
-    "openUnstatedShareOfOpenPct": 41.6,
-    "datedEntries": 442,
+    "entries": 467,
+    "open": 404,
+    "openSharePct": 86.5,
+    "openPermissive": 150,
+    "openPermissiveSharePct": 32.1,
+    "openUnstated": 165,
+    "openUnstatedShareOfOpenPct": 40.8,
+    "datedEntries": 457,
     "undatedEntries": 10,
     "primaryTaskCount": 35,
     "zeroPermissiveTaskCount": 1,
-    "originClassified": 319,
-    "originClassifiedSharePct": 70.6,
-    "originUnstated": 133,
-    "derivedEntries": 72,
-    "lineageEdges": 103,
+    "originClassified": 331,
+    "originClassifiedSharePct": 70.9,
+    "originUnstated": 136,
+    "derivedEntries": 73,
+    "lineageEdges": 104,
     "paperBacked": 158,
-    "paperBackedSharePct": 35,
-    "verifiedEntries": 409,
-    "verifiedSharePct": 90.5
+    "paperBackedSharePct": 33.8,
+    "verifiedEntries": 424,
+    "verifiedSharePct": 90.8
   },
   "categories": [
     {
       "name": "Text, NLP & LLM",
-      "count": 316,
-      "sharePct": 69.9,
+      "count": 327,
+      "sharePct": 70,
       "tiers": {
-        "openPermissive": 96,
+        "openPermissive": 107,
         "openShareAlike": 47,
         "openNcOrCustom": 20,
         "openUnstated": 112,
@@ -43,26 +43,26 @@
     },
     {
       "name": "Speech & Audio",
-      "count": 64,
-      "sharePct": 14.2,
+      "count": 65,
+      "sharePct": 13.9,
       "tiers": {
         "openPermissive": 18,
         "openShareAlike": 5,
         "openNcOrCustom": 4,
-        "openUnstated": 20,
+        "openUnstated": 21,
         "gatedOrRegistration": 5,
         "paid": 12
       }
     },
     {
       "name": "Vision, OCR & Multimodal",
-      "count": 72,
-      "sharePct": 15.9,
+      "count": 75,
+      "sharePct": 16.1,
       "tiers": {
-        "openPermissive": 24,
+        "openPermissive": 25,
         "openShareAlike": 2,
         "openNcOrCustom": 11,
-        "openUnstated": 30,
+        "openUnstated": 32,
         "gatedOrRegistration": 3,
         "paid": 2
       }
@@ -71,42 +71,42 @@
   "access": [
     {
       "access": "Open",
-      "count": 389,
-      "sharePct": 86.1
+      "count": 404,
+      "sharePct": 86.5
     },
     {
       "access": "Paid",
       "count": 31,
-      "sharePct": 6.9
+      "sharePct": 6.6
     },
     {
       "access": "Registration Required",
       "count": 14,
-      "sharePct": 3.1
+      "sharePct": 3
     },
     {
       "access": "Gated",
       "count": 10,
-      "sharePct": 2.2
+      "sharePct": 2.1
     },
     {
       "access": "Application Required",
       "count": 8,
-      "sharePct": 1.8
+      "sharePct": 1.7
     }
   ],
   "readinessTiers": {
     "overall": {
-      "openPermissive": 138,
+      "openPermissive": 150,
       "openShareAlike": 54,
       "openNcOrCustom": 35,
-      "openUnstated": 162,
+      "openUnstated": 165,
       "gatedOrRegistration": 32,
       "paid": 31
     },
     "byCategory": {
       "Text, NLP & LLM": {
-        "openPermissive": 96,
+        "openPermissive": 107,
         "openShareAlike": 47,
         "openNcOrCustom": 20,
         "openUnstated": 112,
@@ -117,15 +117,15 @@
         "openPermissive": 18,
         "openShareAlike": 5,
         "openNcOrCustom": 4,
-        "openUnstated": 20,
+        "openUnstated": 21,
         "gatedOrRegistration": 5,
         "paid": 12
       },
       "Vision, OCR & Multimodal": {
-        "openPermissive": 24,
+        "openPermissive": 25,
         "openShareAlike": 2,
         "openNcOrCustom": 11,
-        "openUnstated": 30,
+        "openUnstated": 32,
         "gatedOrRegistration": 3,
         "paid": 2
       }
@@ -134,7 +134,7 @@
   "years": {
     "cutoffYear": 2016,
     "maxYear": 2026,
-    "datedEntries": 442,
+    "datedEntries": 457,
     "undatedEntries": 10,
     "series": [
       {
@@ -239,48 +239,32 @@
       },
       {
         "period": "2025",
-        "total": 56,
-        "cumulative": 319,
+        "total": 57,
+        "cumulative": 320,
         "byCategory": {
-          "Text, NLP & LLM": 34,
+          "Text, NLP & LLM": 35,
           "Speech & Audio": 8,
           "Vision, OCR & Multimodal": 14
         }
       },
       {
         "period": "2026",
-        "total": 123,
-        "cumulative": 442,
+        "total": 137,
+        "cumulative": 457,
         "byCategory": {
-          "Text, NLP & LLM": 72,
-          "Speech & Audio": 27,
-          "Vision, OCR & Multimodal": 24
+          "Text, NLP & LLM": 82,
+          "Speech & Audio": 28,
+          "Vision, OCR & Multimodal": 27
         }
       }
     ]
   },
   "primaryTasks": [
     {
-      "task": "Benchmarking",
-      "total": 40,
-      "tiers": {
-        "openPermissive": 19,
-        "openShareAlike": 2,
-        "openNcOrCustom": 2,
-        "openUnstated": 15,
-        "gatedOrRegistration": 2,
-        "paid": 0
-      },
-      "categories": {
-        "Text, NLP & LLM": 28,
-        "Vision, OCR & Multimodal": 12
-      }
-    },
-    {
       "task": "Instruction Tuning",
-      "total": 40,
+      "total": 44,
       "tiers": {
-        "openPermissive": 17,
+        "openPermissive": 21,
         "openShareAlike": 2,
         "openNcOrCustom": 3,
         "openUnstated": 18,
@@ -288,8 +272,24 @@
         "paid": 0
       },
       "categories": {
-        "Text, NLP & LLM": 36,
+        "Text, NLP & LLM": 40,
         "Vision, OCR & Multimodal": 4
+      }
+    },
+    {
+      "task": "Benchmarking",
+      "total": 42,
+      "tiers": {
+        "openPermissive": 20,
+        "openShareAlike": 2,
+        "openNcOrCustom": 2,
+        "openUnstated": 16,
+        "gatedOrRegistration": 2,
+        "paid": 0
+      },
+      "categories": {
+        "Text, NLP & LLM": 29,
+        "Vision, OCR & Multimodal": 13
       }
     },
     {
@@ -309,9 +309,9 @@
     },
     {
       "task": "Machine Translation",
-      "total": 31,
+      "total": 32,
       "tiers": {
-        "openPermissive": 5,
+        "openPermissive": 6,
         "openShareAlike": 6,
         "openNcOrCustom": 1,
         "openUnstated": 14,
@@ -319,7 +319,7 @@
         "paid": 3
       },
       "categories": {
-        "Text, NLP & LLM": 27,
+        "Text, NLP & LLM": 28,
         "Speech & Audio": 4
       }
     },
@@ -341,24 +341,24 @@
     },
     {
       "task": "Automatic Speech Recognition",
-      "total": 21,
+      "total": 22,
       "tiers": {
         "openPermissive": 4,
         "openShareAlike": 0,
         "openNcOrCustom": 1,
-        "openUnstated": 6,
+        "openUnstated": 7,
         "gatedOrRegistration": 5,
         "paid": 5
       },
       "categories": {
-        "Speech & Audio": 21
+        "Speech & Audio": 22
       }
     },
     {
       "task": "OCR & Handwriting Recognition",
-      "total": 19,
+      "total": 20,
       "tiers": {
-        "openPermissive": 5,
+        "openPermissive": 6,
         "openShareAlike": 1,
         "openNcOrCustom": 6,
         "openUnstated": 5,
@@ -366,7 +366,7 @@
         "paid": 2
       },
       "categories": {
-        "Vision, OCR & Multimodal": 19
+        "Vision, OCR & Multimodal": 20
       }
     },
     {
@@ -386,24 +386,24 @@
     },
     {
       "task": "Image Captioning",
-      "total": 16,
+      "total": 17,
       "tiers": {
         "openPermissive": 5,
         "openShareAlike": 0,
         "openNcOrCustom": 2,
-        "openUnstated": 9,
+        "openUnstated": 10,
         "gatedOrRegistration": 0,
         "paid": 0
       },
       "categories": {
-        "Vision, OCR & Multimodal": 16
+        "Vision, OCR & Multimodal": 17
       }
     },
     {
       "task": "Question Answering",
-      "total": 16,
+      "total": 17,
       "tiers": {
-        "openPermissive": 3,
+        "openPermissive": 4,
         "openShareAlike": 5,
         "openNcOrCustom": 0,
         "openUnstated": 8,
@@ -411,7 +411,7 @@
         "paid": 0
       },
       "categories": {
-        "Text, NLP & LLM": 14,
+        "Text, NLP & LLM": 15,
         "Speech & Audio": 2
       }
     },
@@ -446,6 +446,21 @@
       }
     },
     {
+      "task": "Reasoning",
+      "total": 13,
+      "tiers": {
+        "openPermissive": 7,
+        "openShareAlike": 0,
+        "openNcOrCustom": 1,
+        "openUnstated": 5,
+        "gatedOrRegistration": 0,
+        "paid": 0
+      },
+      "categories": {
+        "Text, NLP & LLM": 13
+      }
+    },
+    {
       "task": "Text Classification",
       "total": 13,
       "tiers": {
@@ -477,25 +492,10 @@
       }
     },
     {
-      "task": "Reasoning",
-      "total": 12,
-      "tiers": {
-        "openPermissive": 6,
-        "openShareAlike": 0,
-        "openNcOrCustom": 1,
-        "openUnstated": 5,
-        "gatedOrRegistration": 0,
-        "paid": 0
-      },
-      "categories": {
-        "Text, NLP & LLM": 12
-      }
-    },
-    {
       "task": "Inference & Semantic Similarity",
-      "total": 8,
+      "total": 9,
       "tiers": {
-        "openPermissive": 2,
+        "openPermissive": 3,
         "openShareAlike": 1,
         "openNcOrCustom": 1,
         "openUnstated": 4,
@@ -503,7 +503,22 @@
         "paid": 0
       },
       "categories": {
-        "Text, NLP & LLM": 8
+        "Text, NLP & LLM": 9
+      }
+    },
+    {
+      "task": "LLM Safety",
+      "total": 9,
+      "tiers": {
+        "openPermissive": 5,
+        "openShareAlike": 0,
+        "openNcOrCustom": 0,
+        "openUnstated": 4,
+        "gatedOrRegistration": 0,
+        "paid": 0
+      },
+      "categories": {
+        "Text, NLP & LLM": 9
       }
     },
     {
@@ -520,21 +535,6 @@
       "categories": {
         "Text, NLP & LLM": 3,
         "Speech & Audio": 5
-      }
-    },
-    {
-      "task": "LLM Safety",
-      "total": 8,
-      "tiers": {
-        "openPermissive": 4,
-        "openShareAlike": 0,
-        "openNcOrCustom": 0,
-        "openUnstated": 4,
-        "gatedOrRegistration": 0,
-        "paid": 0
-      },
-      "categories": {
-        "Text, NLP & LLM": 8
       }
     },
     {
@@ -629,6 +629,21 @@
       }
     },
     {
+      "task": "Code Generation",
+      "total": 6,
+      "tiers": {
+        "openPermissive": 3,
+        "openShareAlike": 0,
+        "openNcOrCustom": 0,
+        "openUnstated": 3,
+        "gatedOrRegistration": 0,
+        "paid": 0
+      },
+      "categories": {
+        "Text, NLP & LLM": 6
+      }
+    },
+    {
       "task": "Information Retrieval",
       "total": 6,
       "tiers": {
@@ -688,21 +703,6 @@
       "categories": {
         "Text, NLP & LLM": 5,
         "Vision, OCR & Multimodal": 1
-      }
-    },
-    {
-      "task": "Code Generation",
-      "total": 5,
-      "tiers": {
-        "openPermissive": 2,
-        "openShareAlike": 0,
-        "openNcOrCustom": 0,
-        "openUnstated": 3,
-        "gatedOrRegistration": 0,
-        "paid": 0
-      },
-      "categories": {
-        "Text, NLP & LLM": 5
       }
     },
     {
@@ -799,35 +799,35 @@
   "allTaskTags": [
     {
       "task": "Benchmarking",
-      "count": 78
+      "count": 80
+    },
+    {
+      "task": "Instruction Tuning",
+      "count": 47
     },
     {
       "task": "Language Modeling",
       "count": 43
     },
     {
-      "task": "Instruction Tuning",
-      "count": 42
-    },
-    {
       "task": "Machine Translation",
-      "count": 34
+      "count": 35
     },
     {
       "task": "Automatic Speech Recognition",
-      "count": 32
+      "count": 33
     },
     {
       "task": "Lexical Resource",
       "count": 31
     },
     {
-      "task": "OCR & Handwriting Recognition",
-      "count": 20
+      "task": "Question Answering",
+      "count": 22
     },
     {
-      "task": "Question Answering",
-      "count": 20
+      "task": "OCR & Handwriting Recognition",
+      "count": 21
     },
     {
       "task": "Text Classification",
@@ -842,6 +842,14 @@
       "count": 18
     },
     {
+      "task": "Image Captioning",
+      "count": 17
+    },
+    {
+      "task": "Reasoning",
+      "count": 17
+    },
+    {
       "task": "Text-to-Speech",
       "count": 17
     },
@@ -850,12 +858,8 @@
       "count": 16
     },
     {
-      "task": "Image Captioning",
-      "count": 16
-    },
-    {
-      "task": "Reasoning",
-      "count": 15
+      "task": "LLM Safety",
+      "count": 14
     },
     {
       "task": "Morphology & Text Processing",
@@ -866,32 +870,32 @@
       "count": 12
     },
     {
-      "task": "LLM Safety",
-      "count": 11
-    },
-    {
       "task": "Inference & Semantic Similarity",
-      "count": 10
+      "count": 11
     },
     {
       "task": "Summarization",
       "count": 10
     },
     {
-      "task": "Language Identification",
-      "count": 8
+      "task": "Offensive Language & Hate Speech",
+      "count": 9
     },
     {
-      "task": "Offensive Language & Hate Speech",
-      "count": 8
+      "task": "Preference Optimization",
+      "count": 9
     },
     {
       "task": "Visual Question Answering",
-      "count": 8
+      "count": 9
     },
     {
       "task": "Code Generation",
-      "count": 7
+      "count": 8
+    },
+    {
+      "task": "Language Identification",
+      "count": 8
     },
     {
       "task": "Dependency Parsing",
@@ -899,10 +903,6 @@
     },
     {
       "task": "Intent & Slot Filling",
-      "count": 7
-    },
-    {
-      "task": "Preference Optimization",
       "count": 7
     },
     {
@@ -941,63 +941,63 @@
   "licenses": [
     {
       "license": "(unstated)",
-      "count": 182,
-      "sharePct": 40.3,
+      "count": 185,
+      "sharePct": 39.6,
       "classification": "unstated"
     },
     {
       "license": "CC BY 4.0",
-      "count": 48,
-      "sharePct": 10.6,
+      "count": 51,
+      "sharePct": 10.9,
+      "classification": "permissive"
+    },
+    {
+      "license": "Apache-2.0",
+      "count": 50,
+      "sharePct": 10.7,
       "classification": "permissive"
     },
     {
       "license": "CC BY-SA 4.0",
       "count": 47,
-      "sharePct": 10.4,
+      "sharePct": 10.1,
       "classification": "shareAlike"
     },
     {
-      "license": "Apache-2.0",
-      "count": 43,
-      "sharePct": 9.5,
-      "classification": "permissive"
-    },
-    {
       "license": "MIT",
-      "count": 22,
+      "count": 23,
       "sharePct": 4.9,
       "classification": "permissive"
     },
     {
       "license": "CC BY-NC 4.0",
       "count": 16,
-      "sharePct": 3.5,
+      "sharePct": 3.4,
       "classification": "ncOrCustom"
     },
     {
       "license": "CC BY-NC-SA 4.0",
       "count": 13,
-      "sharePct": 2.9,
+      "sharePct": 2.8,
       "classification": "ncOrCustom"
     },
     {
       "license": "CC0 1.0",
       "count": 13,
-      "sharePct": 2.9,
+      "sharePct": 2.8,
+      "classification": "permissive"
+    },
+    {
+      "license": "ODC Attribution",
+      "count": 11,
+      "sharePct": 2.4,
       "classification": "permissive"
     },
     {
       "license": "LDC User Agreement for Non-Members",
       "count": 10,
-      "sharePct": 2.2,
+      "sharePct": 2.1,
       "classification": "ncOrCustom"
-    },
-    {
-      "license": "ODC Attribution",
-      "count": 10,
-      "sharePct": 2.2,
-      "classification": "permissive"
     },
     {
       "license": "ELRA VAR",
@@ -1032,7 +1032,7 @@
     {
       "license": "Research use only",
       "count": 3,
-      "sharePct": 0.7,
+      "sharePct": 0.6,
       "classification": "ncOrCustom"
     },
     {
@@ -1128,7 +1128,7 @@
   ],
   "hosting": {
     "overall": {
-      "huggingface": 281,
+      "huggingface": 296,
       "github": 58,
       "elraLdc": 29,
       "doiArchive": 17,
@@ -1162,9 +1162,9 @@
       {
         "era": "2024-2026",
         "label": "2024–2026",
-        "total": 265,
+        "total": 280,
         "counts": {
-          "huggingface": 236,
+          "huggingface": 251,
           "github": 9,
           "elraLdc": 4,
           "doiArchive": 11,
@@ -1176,33 +1176,33 @@
     "topDomains": [
       {
         "domain": "huggingface.co",
-        "count": 281,
-        "sharePct": 62.2
+        "count": 296,
+        "sharePct": 63.4
       },
       {
         "domain": "github.com",
         "count": 58,
-        "sharePct": 12.8
+        "sharePct": 12.4
       },
       {
         "domain": "catalog.elra.info",
         "count": 15,
-        "sharePct": 3.3
+        "sharePct": 3.2
       },
       {
         "domain": "catalog.ldc.upenn.edu",
         "count": 14,
-        "sharePct": 3.1
+        "sharePct": 3
       },
       {
         "domain": "zenodo.org",
         "count": 13,
-        "sharePct": 2.9
+        "sharePct": 2.8
       },
       {
         "domain": "opus.nlpl.eu",
         "count": 10,
-        "sharePct": 2.2
+        "sharePct": 2.1
       },
       {
         "domain": "tscorpus.com",
@@ -1212,17 +1212,17 @@
       {
         "domain": "kaggle.com",
         "count": 3,
-        "sharePct": 0.7
+        "sharePct": 0.6
       },
       {
         "domain": "saifmohammad.com",
         "count": 3,
-        "sharePct": 0.7
+        "sharePct": 0.6
       },
       {
         "domain": "universaldependencies.org",
         "count": 3,
-        "sharePct": 0.7
+        "sharePct": 0.6
       },
       {
         "domain": "aclanthology.org",
@@ -1252,38 +1252,38 @@
     ]
   },
   "origins": {
-    "classified": 319,
-    "unstated": 133,
+    "classified": 331,
+    "unstated": 136,
     "overall": {
       "Original": 129,
-      "Translated": 81,
-      "Synthetic": 34,
-      "Template": 15,
-      "Derived": 60,
-      "unstated": 133
+      "Translated": 84,
+      "Synthetic": 40,
+      "Template": 17,
+      "Derived": 61,
+      "unstated": 136
     },
     "byCategory": {
       "Text, NLP & LLM": {
         "Original": 87,
-        "Translated": 62,
-        "Synthetic": 20,
-        "Template": 10,
+        "Translated": 63,
+        "Synthetic": 26,
+        "Template": 11,
         "Derived": 34,
-        "unstated": 103
+        "unstated": 106
       },
       "Speech & Audio": {
         "Original": 18,
         "Translated": 2,
         "Synthetic": 13,
         "Template": 0,
-        "Derived": 20,
+        "Derived": 21,
         "unstated": 11
       },
       "Vision, OCR & Multimodal": {
         "Original": 24,
-        "Translated": 17,
+        "Translated": 19,
         "Synthetic": 1,
-        "Template": 5,
+        "Template": 6,
         "Derived": 6,
         "unstated": 19
       }
@@ -1318,24 +1318,24 @@
       {
         "era": "2024-2026",
         "label": "2024–2026",
-        "total": 265,
+        "total": 280,
         "counts": {
           "Original": 56,
-          "Translated": 57,
-          "Synthetic": 34,
-          "Template": 14,
-          "Derived": 37,
-          "unstated": 67
+          "Translated": 60,
+          "Synthetic": 40,
+          "Template": 16,
+          "Derived": 38,
+          "unstated": 70
         }
       }
     ],
     "undatedTotal": 10
   },
   "lineage": {
-    "derivedEntries": 72,
+    "derivedEntries": 73,
     "distinctParents": 61,
     "rootParents": 50,
-    "edges": 103,
+    "edges": 104,
     "multiParentEntries": 15,
     "topParents": [
       {
@@ -1383,69 +1383,69 @@
   "completeness": [
     {
       "field": "released",
-      "populated": 442,
+      "populated": 457,
       "missing": 10,
-      "coveragePct": 97.8
+      "coveragePct": 97.9
     },
     {
       "field": "description",
-      "populated": 452,
+      "populated": 467,
       "missing": 0,
       "coveragePct": 100
     },
     {
       "field": "size",
-      "populated": 402,
+      "populated": 417,
       "missing": 50,
-      "coveragePct": 88.9
+      "coveragePct": 89.3
     },
     {
       "field": "scale",
-      "populated": 443,
+      "populated": 458,
       "missing": 9,
-      "coveragePct": 98
+      "coveragePct": 98.1
     },
     {
       "field": "task",
-      "populated": 452,
+      "populated": 467,
       "missing": 0,
       "coveragePct": 100
     },
     {
       "field": "license",
-      "populated": 270,
-      "missing": 182,
-      "coveragePct": 59.7
+      "populated": 282,
+      "missing": 185,
+      "coveragePct": 60.4
     },
     {
       "field": "downloadUrl",
-      "populated": 375,
+      "populated": 390,
       "missing": 77,
-      "coveragePct": 83
+      "coveragePct": 83.5
     },
     {
       "field": "origin",
-      "populated": 319,
-      "missing": 133,
-      "coveragePct": 70.6
+      "populated": 331,
+      "missing": 136,
+      "coveragePct": 70.9
     },
     {
       "field": "derivativeOf",
-      "populated": 72,
-      "missing": 380,
-      "coveragePct": 15.9
+      "populated": 73,
+      "missing": 394,
+      "coveragePct": 15.6
     },
     {
       "field": "paperUrl",
       "populated": 158,
-      "missing": 294,
-      "coveragePct": 35
+      "missing": 309,
+      "coveragePct": 33.8
     },
     {
       "field": "lastVerified",
-      "populated": 409,
+      "populated": 424,
       "missing": 43,
-      "coveragePct": 90.5
+      "coveragePct": 90.8
     }
   ]
 }
