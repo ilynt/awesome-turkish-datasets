@@ -23,5 +23,10 @@
     "dataset": "FineWiki",
     "kind": "licence-unmapped",
     "reason": "Reviewed 2026-12: catalog value is intentional (CC BY-SA 4.0 / GFDL dual license)"
+  },
+  {
+    "dataset": "Basis Conversations 1500",
+    "kind": "licence-unmapped",
+    "reason": "Reviewed 2026-12: catalog value is intentional (Basis Data License 1.0; HF card uses license:other)"
   }
 ]
